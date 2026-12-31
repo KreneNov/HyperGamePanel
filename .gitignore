@@ -1,6 +1,28 @@
+# Signing
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Build output
+build/
 .gradle/
 .kotlin/
-build/
+*.apk
+*.aab
+
+# Local machine and IDE
 local.properties
 .idea/
 *.iml
+.DS_Store
+Thumbs.db
+
+# Working notes, dumps and test captures
+CLAUDE.md
+HOOK_MAP.md
+gt_*.png
+gt_*.xml
+*.log
+*.tmp
+*.hprof
