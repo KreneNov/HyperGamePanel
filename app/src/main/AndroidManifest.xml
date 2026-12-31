@@ -39,7 +39,7 @@
         <!-- Exported for securitycenter (UID system); PanelProvider rejects every other caller. -->
         <provider
             android:name=".provider.PanelProvider"
-            android:authorities="com.gtpanel.module.panel"
+            android:authorities="io.github.krenenov.hypergamepanel.panel"
             android:exported="true" />
     </application>
 </manifest>

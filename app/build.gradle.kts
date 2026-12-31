@@ -15,11 +15,11 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.gtpanel.module"
+        applicationId = "io.github.krenenov.hypergamepanel"
         minSdk = 31 // RenderEffect
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.0.0"
+        versionCode = 7
+        versionName = "1.0.1"
     }
 
     signingConfigs {
@@ -54,7 +54,7 @@ android {
     }
 }
 
-// HyperGamePanel-v1.0.0-release.apk
+// HyperGamePanel-v1.0.1-release.apk
 base.archivesName = "HyperGamePanel-v${android.defaultConfig.versionName}"
 
 // Debug builds work without the release key; release builds stop early with a clear message.

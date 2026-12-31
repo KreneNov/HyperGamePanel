@@ -1,7 +1,7 @@
 package com.gtpanel.module.config
 
 object ConfigContract {
-    const val AUTHORITY = "com.gtpanel.module.panel"
+    const val AUTHORITY = "io.github.krenenov.hypergamepanel.panel"
     const val PATH_CONFIG = "config"
     const val PATH_WALLPAPER = "wallpaper"
 
